@@ -8,6 +8,7 @@ public class HelloApp {
         String name = sc.nextLine();
 
         System.out.println("Name: " + name);
+        System.out.println("hi");
 
         sc.close();
     }
