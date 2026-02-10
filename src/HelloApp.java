@@ -9,6 +9,7 @@ public class HelloApp {
 
         System.out.println("Name: " + name);
         System.out.println("hi");
+        System.out.println("hi");
 
         sc.close();
     }
